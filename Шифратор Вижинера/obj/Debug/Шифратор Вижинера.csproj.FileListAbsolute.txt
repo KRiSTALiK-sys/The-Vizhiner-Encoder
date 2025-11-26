@@ -1,0 +1,20 @@
+C:\Users\dimad\Desktop\программирование\Шифратор Вижинера\Шифратор Вижинера\bin\Debug\Шифратор Вижинера.exe.config
+C:\Users\dimad\Desktop\программирование\Шифратор Вижинера\Шифратор Вижинера\bin\Debug\Шифратор Вижинера.exe
+C:\Users\dimad\Desktop\программирование\Шифратор Вижинера\Шифратор Вижинера\bin\Debug\Шифратор Вижинера.pdb
+C:\Users\dimad\Desktop\программирование\Шифратор Вижинера\Шифратор Вижинера\obj\Debug\Шифратор Вижинера.csproj.AssemblyReference.cache
+C:\Users\dimad\Desktop\программирование\Шифратор Вижинера\Шифратор Вижинера\obj\Debug\Шифратор_Вижинера.Form1.resources
+C:\Users\dimad\Desktop\программирование\Шифратор Вижинера\Шифратор Вижинера\obj\Debug\Шифратор_Вижинера.Properties.Resources.resources
+C:\Users\dimad\Desktop\программирование\Шифратор Вижинера\Шифратор Вижинера\obj\Debug\Шифратор Вижинера.csproj.GenerateResource.cache
+C:\Users\dimad\Desktop\программирование\Шифратор Вижинера\Шифратор Вижинера\obj\Debug\Шифратор Вижинера.csproj.CoreCompileInputs.cache
+C:\Users\dimad\Desktop\программирование\Шифратор Вижинера\Шифратор Вижинера\obj\Debug\Шифратор Вижинера.exe
+C:\Users\dimad\Desktop\программирование\Шифратор Вижинера\Шифратор Вижинера\obj\Debug\Шифратор Вижинера.pdb
+C:\Users\dimad\OneDrive\Desktop\Мои проекты\Шифратор Вижинера\Шифратор Вижинера\bin\Debug\Шифратор Вижинера.exe.config
+C:\Users\dimad\OneDrive\Desktop\Мои проекты\Шифратор Вижинера\Шифратор Вижинера\bin\Debug\Шифратор Вижинера.exe
+C:\Users\dimad\OneDrive\Desktop\Мои проекты\Шифратор Вижинера\Шифратор Вижинера\bin\Debug\Шифратор Вижинера.pdb
+C:\Users\dimad\OneDrive\Desktop\Мои проекты\Шифратор Вижинера\Шифратор Вижинера\obj\Debug\Шифратор Вижинера.csproj.AssemblyReference.cache
+C:\Users\dimad\OneDrive\Desktop\Мои проекты\Шифратор Вижинера\Шифратор Вижинера\obj\Debug\Шифратор_Вижинера.Form1.resources
+C:\Users\dimad\OneDrive\Desktop\Мои проекты\Шифратор Вижинера\Шифратор Вижинера\obj\Debug\Шифратор_Вижинера.Properties.Resources.resources
+C:\Users\dimad\OneDrive\Desktop\Мои проекты\Шифратор Вижинера\Шифратор Вижинера\obj\Debug\Шифратор Вижинера.csproj.GenerateResource.cache
+C:\Users\dimad\OneDrive\Desktop\Мои проекты\Шифратор Вижинера\Шифратор Вижинера\obj\Debug\Шифратор Вижинера.csproj.CoreCompileInputs.cache
+C:\Users\dimad\OneDrive\Desktop\Мои проекты\Шифратор Вижинера\Шифратор Вижинера\obj\Debug\Шифратор Вижинера.exe
+C:\Users\dimad\OneDrive\Desktop\Мои проекты\Шифратор Вижинера\Шифратор Вижинера\obj\Debug\Шифратор Вижинера.pdb
